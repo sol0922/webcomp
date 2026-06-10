@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebComp - Login</title>
+    <link rel="stylesheet" href="css/signup-styles.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">WebComp</div>
+        <div class="nav-links">
+            <a href="home.html">Home</a>
+            <a href="signup.html">Register</a>
+            <a href="login.html" class="active">Login</a>
+        </div>
+    </nav>
+
+    <main class="form-container">
+        <div class="hero-panel">
+            <div>
+                <span class="headline-label">Member Access</span>
+                <h1>Welcome back to WebComp.</h1>
+                <p>Sign in to manage your registrations, access course materials, and continue learning.</p>
+            </div>
+            <div class="hero-badge">Secure login • fast access • student portal</div>
+        </div>
+
+        <div class="form-card">
+            <h2>Login to your account</h2>
+            <p>Enter your email and password to continue to the WebComp student dashboard.</p>
+
+            <div id="loginForm">
+                <div class="form-group">
+                    <label for="loginEmail">Email Address</label>
+                    <input type="email" id="loginEmail" required placeholder="john@example.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="loginPassword">Password</label>
+                    <input type="password" id="loginPassword" required placeholder="••••••••">
+                </div>
+                  <a href="course.html">
+                <button type="button" id="loginButton" class="submit-btn">Login</button></a>
+            </div>
+
+            <div id="loginFeedback" class="feedback-message hidden"></div>
+        </div>
+    </main>
+
+    <script src="/js/login.js" defer></script>
+</body>
+</html>

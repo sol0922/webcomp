@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html >
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebComp - Student Registration</title>
+    <link rel="stylesheet" href="css/signup-styles.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">WebComp</div>
+        <div class="nav-links">
+            <a href="home.html">Home</a>
+            <a href="signup.html" class="active">Register</a>
+
+            <a href="login.html">Login</a>
+        </div>
+    </nav>
+
+    <main class="form-container">
+        <div class="hero-panel">
+            <div>
+                <span class="headline-label">Admissions Open</span>
+                <h1>Start your tech journey with WebComp.</h1>
+                <p>Register for one of our hands-on computer science courses and learn the skills employers want.</p>
+            </div>
+            <div class="hero-badge">100% online friendly • beginner-friendly • expert mentors</div>
+        </div>
+
+        <div class="form-card">
+            <h2>Sign up for course access</h2>
+            <p>Fill out the form below to reserve your spot and receive onboarding details instantly.</p>
+            
+            <form id="signupForm">
+                <div class="form-group">
+                    <label for="studentName">Full Name</label>
+                    <input type="text" id="studentName" required placeholder="John Doe">
+                </div>
+
+                <div class="form-group">
+                    <label for="studentEmail">Email Address</label>
+                    <input type="email" id="studentEmail" required placeholder="john@example.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="courseSelect">Select Course</label>
+                    <select id="courseSelect" required>
+                        <option value="" disabled selected>Choose a computer course</option>
+                        <option value="Full-Stack Web Development">Full-Stack Web Development</option>
+                        <option value="Python for Data Science">Python for Data Science</option>
+                        <option value="Cybersecurity Essentials">Cybersecurity Essentials</option>
+                        <option value="Google Workshop">Google Workshop</option>
+                        <option value="English and Soft Skills">English and Soft Skills</option>
+                        <option value="AI &ML">AI &ML</option>
+                        <option value="Internet of Things">Internet of ThingsS</option>
+                         
+                    </select>
+                </div>
+
+                <button type="submit" class="submit-btn">Submit Registration</button>
+            </form>
+            
+            <div id="formFeedback" class="feedback-message hidden"></div>
+        </div>
+    </main>
+
+    <script src="js/signup.js"></script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+/* Form Layout Style wrapper */
+.form-container {
+    max-width: 500px;
+    margin: 4rem auto;
+    padding: 0 1rem;
+}
+
+.form-card {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+}
+
+.form-card h2 {
+    margin-bottom: 0.5rem;
+    color: #0f172a;
+}
+
+.form-card p {
+    color: #64748b;
+    margin-bottom: 2rem;
+    font-size: 0.95rem;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: #334155;
+    font-size: 0.9rem;
+}
+
+.form-group input, .form-group select {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 1rem;
+    color: #0f172a;
+    background-color: #f8fafc;
+}
+
+.form-group input:focus, .form-group select:focus {
+    outline: 2px solid #2563eb;
+    background-color: white;
+}
+
+.submit-btn {
+    width: 100%;
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 0.85rem;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.submit-btn:hover {
+    background: #1d4ed8;
+}
+
+/* Feedback Styling responses */
+.feedback-message {
+    margin-top: 1.5rem;
+    padding: 0.75rem;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    text-align: center;
+    font-weight: 500;
+}
+
+.feedback-message.success {
+    background-color: #dcfce7;
+    color: #166534;
+}
+
+.feedback-message.error {
+    background-color: #fee2e2;
+    color: #991b1b;
+}
+
+.hidden {
+    display: none;
+}
